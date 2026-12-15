@@ -33,3 +33,7 @@ Never do both — that would double-load and render twice.
 ## Known limitation
 
 If the TUI starts (or this plugin hot-reloads) while a query is already running, elapsed seeds at mount time rather than the true start time. The status signal flips within milliseconds of the server event, so in normal use the seed is accurate.
+
+## Disclaimer
+
+This code was generated with the Qwen4 model, via [OpenCode](https://opencode.ai).
