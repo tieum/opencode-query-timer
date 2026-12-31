@@ -4,7 +4,7 @@
 // Discovered automatically by OpenCode as the `tui` part of this plugin
 // directory (<global-config>/plugins/query-timer/tui.tsx). No cli.json entry
 // needed; if it ever fails to load, register the directory explicitly:
-//   "plugins": ["/Users/tieum/.config/opencode/plugins/query-timer"]
+//   "plugins": ["~/.config/opencode/plugins/query-timer"]
 // in cli.json (never both — that would double-load and render twice).
 //
 // Behavior:
